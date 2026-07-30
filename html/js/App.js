@@ -108,7 +108,7 @@ function App() {
                         <div className="mt-10" style=${{ textAlign: 'left' }}>
                             <p style=${{ fontSize: '12px', fontWeight: '900', color: '#94a3b8', textTransform: 'uppercase', marginBottom: '1rem' }}>Catégories à réviser</p>
                             <div style=${{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '2rem' }}>
-                                ${['Orthographe', 'Syntaxe', 'Lexique', 'Ponctuation'].map(cat => html`
+                                ${['Orthographe', 'Syntaxe', 'Lexique', 'Ponctuation', 'Marqueurs de relation', 'Vocabulaire'].map(cat => html`
                                     <button 
                                         key=${cat}
                                         onClick=${() => toggleCategory(cat)}
