@@ -1,5 +1,5 @@
 import htm from 'https://unpkg.com/htm?module';
-import { QUIZ_DATA } from './data/index.js';
+import { QUIZ_DATA, CATEGORIES } from './data/index.js';
 import { 
     BookOpen, 
     CheckCircle2, 
@@ -22,7 +22,7 @@ const { useState, useEffect } = React;
 
 function App() {
     const [gameState, setGameState] = useState('welcome');
-    const [categories, setCategories] = useState(['Orthographe', 'Lexique']);
+    const [categories, setCategories] = useState(['Orthographe grammaticale', 'Vocabulaire']);
     const [limit, setLimit] = useState(10);
     const [sessionQuestions, setSessionQuestions] = useState([]);
     const [currentIndex, setCurrentIndex] = useState(0);
@@ -108,7 +108,7 @@ function App() {
                         <div className="mt-10" style=${{ textAlign: 'left' }}>
                             <p style=${{ fontSize: '12px', fontWeight: '900', color: '#94a3b8', textTransform: 'uppercase', marginBottom: '1rem' }}>Catégories à réviser</p>
                             <div style=${{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '2rem' }}>
-                                ${['Orthographe', 'Syntaxe', 'Lexique', 'Ponctuation', 'Marqueurs de relation', 'Vocabulaire'].map(cat => html`
+                                ${CATEGORIES.map(cat => html`
                                     <button 
                                         key=${cat}
                                         onClick=${() => toggleCategory(cat)}
@@ -168,6 +168,9 @@ function App() {
                                 </div>
                             </div>
                             <h3 className="question-text">${currentQuestion.question}</h3>
+                            ${currentQuestion.stem && html`
+                                <p className="question-stem" dangerouslySetInnerHTML=${{ __html: currentQuestion.stem }}></p>
+                            `}
                             <div className="options-list">
                                 ${currentQuestion.options.map((option, idx) => {
                                     const statusClass = showFeedback 
@@ -176,7 +179,7 @@ function App() {
                                     
                                     return html`
                                         <button key=${idx} disabled=${showFeedback} onClick=${() => handleAnswerSelect(idx)} className=${`option-btn ${statusClass}`}>
-                                            <span>${option}</span>
+                                            <span dangerouslySetInnerHTML=${{ __html: option }}></span>
                                             ${showFeedback && (idx === currentQuestion.correctAnswer 
                                                 ? html`<${CheckCircle2} size=${24} />` 
                                                 : (idx === selectedAnswer ? html`<${XCircle} size=${24} />` : null))}
@@ -195,11 +198,13 @@ function App() {
                                             <${Info} size=${24} />
                                         </div>
                                         <div className="feedback-content">
-                                            <p className="label">Justification BDL</p>
+                                            <p className="label">${selectedAnswer === currentQuestion.correctAnswer ? 'Bonne réponse' : 'Explication'}</p>
                                             <p className="feedback-text">${currentQuestion.explanation}</p>
-                                            <a href=${currentQuestion.bdlLink} target="_blank" rel="noopener noreferrer" className="bdl-link">
-                                                Consulter l'article officiel <${ExternalLink} size=${16} />
-                                            </a>
+                                            ${currentQuestion.bdlLink && html`
+                                                <a href=${currentQuestion.bdlLink} target="_blank" rel="noopener noreferrer" className="bdl-link">
+                                                    Consulter l'article officiel <${ExternalLink} size=${16} />
+                                                </a>
+                                            `}
                                         </div>
                                     </div>
                                 </div>

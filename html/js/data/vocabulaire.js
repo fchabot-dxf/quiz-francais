@@ -1,132 +1,214 @@
+// Format « définition » : choisir la bonne définition du mot, du préfixe,
+// du suffixe ou de l'expression. correctAnswer = index de la bonne réponse.
 export const vocabulaireQuestions = [
     {
-        id: "v1",
+        id: "voc1",
         category: "Vocabulaire",
-        topic: "Deuxième / second",
-        question: "Dans quel cas est-il préférable d'employer « second » plutôt que « deuxième » ?",
-        options: [
-            "Quand l'énumération s'arrête à deux éléments",
-            "Quand il y a plus de deux éléments",
-            "Uniquement devant un nom féminin",
-            "Dans une énumération de plus de dix éléments"
-        ],
+        type: "definition",
+        topic: "Suffixe -logie",
+        question: "Que signifie le suffixe « -logie » comme dans « biologie » ?",
+        options: ["étude de", "écriture de", "relation avec", "description de"],
         correctAnswer: 0,
-        explanation: "'Deuxième' et 'second' sont synonymes, mais on emploie traditionnellement 'second' lorsqu'il n'y a que deux éléments (« la Seconde Guerre mondiale ») et 'deuxième' quand la série en compte davantage.",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/24817/le-vocabulaire/nuances-semantiques/difference-entre-deuxieme-et-second"
+        explanation: "Le suffixe « -logie » (du grec logos) signifie « étude, science de » : la biologie est l'étude du vivant."
     },
     {
-        id: "v2",
+        id: "voc2",
         category: "Vocabulaire",
-        topic: "Baser / fonder",
-        question: "Choisissez la formulation la plus soignée : « Sa décision est ________ des faits vérifiés. »",
-        options: ["basée sur", "fondée sur", "basée avec", "fondée dans"],
+        type: "definition",
+        topic: "Préfixe anti-",
+        question: "Que signifie le préfixe « anti- » comme dans « antibiotique » ?",
+        options: ["contre", "pour", "avec", "après"],
+        correctAnswer: 0,
+        explanation: "Le préfixe « anti- » signifie « contre » : un antibiotique agit contre les bactéries."
+    },
+    {
+        id: "voc3",
+        category: "Vocabulaire",
+        type: "definition",
+        topic: "Suffixe -vore",
+        question: "Que signifie le suffixe « -vore » comme dans « herbivore » ?",
+        options: ["qui fuit", "qui détruit", "qui mange", "qui crée"],
+        correctAnswer: 2,
+        explanation: "Le suffixe « -vore » (du latin vorare) signifie « qui mange » : un herbivore se nourrit d'herbe."
+    },
+    {
+        id: "voc4",
+        category: "Vocabulaire",
+        type: "definition",
+        topic: "Verbe galvaniser",
+        question: "Que signifie le verbe « galvaniser » ?",
+        options: ["immobiliser", "encourager vivement", "ignorer", "fatiguer"],
         correctAnswer: 1,
-        explanation: "Dans la langue soignée, on préfère 'fonder sur' (« une décision fondée sur des faits ») à 'baser sur', jugé plus familier. On construit toujours ces verbes avec la préposition 'sur'.",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/22943/le-vocabulaire/nuances-semantiques/difference-entre-baser-et-fonder"
+        explanation: "« Galvaniser » signifie stimuler, enthousiasmer, pousser à l'action avec énergie."
     },
     {
-        id: "v3",
+        id: "voc5",
         category: "Vocabulaire",
-        topic: "Information / renseignement",
-        question: "Choisissez le mot juste : « J'ai téléphoné à la gare pour obtenir un ________ sur les horaires. »",
-        options: ["renseignement", "information", "avertissement", "enseignement"],
+        type: "definition",
+        topic: "Adjectif pondéré",
+        question: "Que signifie l'adjectif « pondéré » ?",
+        options: ["équilibré", "impatient", "excité", "indifférent"],
         correctAnswer: 0,
-        explanation: "Un 'renseignement' est une précision ponctuelle que l'on demande ou que l'on fournit. Une 'information' désigne plutôt une nouvelle ou un ensemble de données communiquées au public.",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/22926/le-vocabulaire/nuances-semantiques/difference-entre-information-et-renseignement"
+        explanation: "Une personne « pondérée » est mesurée, calme et équilibrée dans ses jugements."
     },
     {
-        id: "v4",
+        id: "voc6",
         category: "Vocabulaire",
-        topic: "Enfantin / infantile",
-        question: "Choisissez l'adjectif correct pour qualifier un comportement puéril et peu mature chez un adulte : « Son attitude ________ agace ses collègues. »",
-        options: ["enfantine", "infantile", "enfançonne", "enfantée"],
+        type: "definition",
+        topic: "Verbe cautionner",
+        question: "Que signifie le verbe « cautionner » ?",
+        options: ["contredire", "approuver", "condamner", "éviter"],
         correctAnswer: 1,
-        explanation: "'Infantile', appliqué à un adulte, a une valeur péjorative et signifie « puéril, peu mature ». 'Enfantin' se dit surtout de ce qui est propre à l'enfant ou de ce qui est très simple (« un jeu enfantin »).",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/22546/le-vocabulaire/paronymes/sens-et-emploi-de-enfantin-et-de-infantile"
+        explanation: "« Cautionner » signifie soutenir, approuver, se porter garant de quelque chose."
     },
     {
-        id: "v5",
+        id: "voc7",
         category: "Vocabulaire",
-        topic: "Sens d'une locution",
-        question: "Que signifie la locution « à l'instar de » ?",
-        options: ["À la manière de, comme", "Contrairement à", "Au détriment de", "En l'absence de"],
-        correctAnswer: 0,
-        explanation: "'À l'instar de' signifie « à la manière de, comme » et marque une ressemblance. C'est un piège fréquent : la locution n'exprime PAS l'opposition.",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/25379/le-vocabulaire/tours-dhorizon-et-autres-explications/tours-dhorizon/emploi-de-a-linstar-de"
-    },
-    {
-        id: "v6",
-        category: "Vocabulaire",
-        topic: "Registre de langue",
-        question: "Lequel de ces mots appartient au registre FAMILIER ?",
-        options: ["automobile", "bagnole", "voiture", "véhicule"],
+        type: "definition",
+        topic: "Adjectif volubile",
+        question: "Que signifie l'adjectif « volubile » ?",
+        options: ["silencieux", "qui parle beaucoup", "qui bouge beaucoup", "timide"],
         correctAnswer: 1,
-        explanation: "'Bagnole' relève du registre familier. 'Voiture', 'automobile' et 'véhicule' appartiennent au registre courant ou soutenu. Le choix du mot doit être adapté à la situation de communication.",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26570883/registre-de-langue"
+        explanation: "Une personne « volubile » parle beaucoup, avec abondance et rapidité."
     },
     {
-        id: "v7",
+        id: "voc8",
         category: "Vocabulaire",
-        topic: "Synonymes",
-        question: "Quel verbe est un synonyme soutenu de « finir » ?",
-        options: ["achever", "amorcer", "hésiter", "prolonger"],
+        type: "definition",
+        topic: "Verbe obtempérer",
+        question: "Que signifie le verbe « obtempérer » ?",
+        options: ["obéir", "discuter", "protester", "ignorer"],
         correctAnswer: 0,
-        explanation: "'Achever' est un synonyme de « finir, mener à terme ». 'Amorcer' signifie au contraire « commencer », et 'prolonger' « faire durer plus longtemps ».",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/le-vocabulaire/nuances-semantiques"
+        explanation: "« Obtempérer » signifie obéir, se soumettre à un ordre."
     },
     {
-        id: "v8",
+        id: "voc9",
         category: "Vocabulaire",
-        topic: "Sens propre / sens figuré",
-        question: "Dans « Il a dévoré ce roman en une nuit », le verbe « dévorer » est employé au sens…",
-        options: ["figuré", "propre", "littéral", "impropre"],
+        type: "definition",
+        topic: "Expression « passer l'éponge »",
+        question: "Que signifie l'expression « passer l'éponge » ?",
+        options: ["pardonner", "ignorer", "se disputer", "s'entêter"],
         correctAnswer: 0,
-        explanation: "Au sens propre, 'dévorer' signifie « manger avidement ». Ici, il est employé au sens figuré : lire avec avidité. Le sens figuré résulte d'une image.",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/le-vocabulaire/nuances-semantiques"
+        explanation: "« Passer l'éponge » signifie pardonner, oublier une faute ou un tort."
     },
     {
-        id: "v9",
+        id: "voc10",
         category: "Vocabulaire",
-        topic: "Indien / hindou",
-        question: "Quel mot désigne une personne qui pratique l'hindouisme ?",
-        options: ["Indien", "Hindou", "Indou", "Indianiste"],
+        type: "definition",
+        topic: "Expression « être sur des charbons ardents »",
+        question: "Que signifie l'expression « être sur des charbons ardents » ?",
+        options: ["être très impatient", "être à l'aise", "être indifférent", "être découragé"],
+        correctAnswer: 0,
+        explanation: "« Être sur des charbons ardents » signifie être très impatient, anxieux, dans l'attente fébrile de quelque chose."
+    },
+    {
+        id: "voc11",
+        category: "Vocabulaire",
+        type: "definition",
+        topic: "Expression « mettre sur un piédestal »",
+        question: "Que signifie l'expression « mettre sur un piédestal » ?",
+        options: ["se moquer", "critiquer", "admirer", "rabaisser"],
+        correctAnswer: 2,
+        explanation: "« Mettre sur un piédestal » signifie admirer, idéaliser, vouer une grande admiration à quelqu'un."
+    },
+    {
+        id: "voc12",
+        category: "Vocabulaire",
+        type: "definition",
+        topic: "Expression « au pied de la lettre »",
+        question: "Que signifie l'expression « au pied de la lettre » ?",
+        options: ["littéralement", "de manière vague", "avec scepticisme", "avec prudence"],
+        correctAnswer: 0,
+        explanation: "« Prendre au pied de la lettre » signifie prendre au sens strict, littéralement."
+    },
+    {
+        id: "voc13",
+        category: "Vocabulaire",
+        type: "definition",
+        topic: "Expression « couper les cheveux en quatre »",
+        question: "Que signifie l'expression « couper les cheveux en quatre » ?",
+        options: ["être méticuleux à l'excès", "être impatient", "être très pressé", "être négligent"],
+        correctAnswer: 0,
+        explanation: "« Couper les cheveux en quatre » signifie se perdre dans des détails inutiles, être excessivement minutieux."
+    },
+    {
+        id: "voc14",
+        category: "Vocabulaire",
+        type: "definition",
+        topic: "Adjectif laconique",
+        question: "Que signifie l'adjectif « laconique » ?",
+        options: ["bavard", "bref et concis", "ennuyeux", "confus"],
         correctAnswer: 1,
-        explanation: "'Hindou' qualifie ce qui a rapport à l'hindouisme et désigne un adepte de cette religion. 'Indien' désigne un habitant de l'Inde, quelle que soit sa religion.",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/25256/le-vocabulaire/nuances-semantiques/difference-entre-indien-et-hindou"
+        explanation: "Une réponse « laconique » est exprimée en peu de mots, de façon brève et concise."
     },
     {
-        id: "v10",
+        id: "voc15",
         category: "Vocabulaire",
-        topic: "Antonymes",
-        question: "Quel mot est l'antonyme (le contraire) de « éphémère » ?",
-        options: ["durable", "fugace", "passager", "momentané"],
-        correctAnswer: 0,
-        explanation: "'Éphémère' signifie « qui dure très peu de temps ». Son antonyme est 'durable'. 'Fugace', 'passager' et 'momentané' en sont au contraire des synonymes.",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/le-vocabulaire/nuances-semantiques"
+        type: "definition",
+        topic: "Verbe éluder",
+        question: "Que signifie le verbe « éluder » ?",
+        options: ["résoudre", "éviter, esquiver", "expliquer", "accepter"],
+        correctAnswer: 1,
+        explanation: "« Éluder » signifie éviter adroitement, esquiver une question ou une difficulté."
     },
     {
-        id: "v11",
+        id: "voc16",
         category: "Vocabulaire",
-        topic: "Faux-amis",
-        question: "En français soigné, que signifie l'adverbe « éventuellement » ?",
-        options: [
-            "Le cas échéant, possiblement",
-            "Finalement, en fin de compte",
-            "Immédiatement, sur-le-champ",
-            "Certainement, à coup sûr"
-        ],
+        type: "definition",
+        topic: "Expression « tomber dans les pommes »",
+        question: "Que signifie l'expression « tomber dans les pommes » ?",
+        options: ["s'évanouir", "se tromper", "réussir", "s'endormir"],
         correctAnswer: 0,
-        explanation: "'Éventuellement' signifie « le cas échéant, possiblement ». C'est un faux-ami de l'anglais 'eventually' (qui signifie « finalement, à la longue »).",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/le-vocabulaire/nuances-semantiques"
+        explanation: "« Tomber dans les pommes » est une expression familière qui signifie s'évanouir, perdre connaissance."
     },
     {
-        id: "v12",
+        id: "voc17",
         category: "Vocabulaire",
-        topic: "Mot juste",
-        question: "Choisissez le verbe le plus précis : « L'entreprise va ________ ses effectifs de 10 %. »",
-        options: ["réduire", "rapetisser", "raccourcir", "abréger"],
+        type: "definition",
+        topic: "Préfixe poly-",
+        question: "Que signifie le préfixe « poly- » comme dans « polygone » ?",
+        options: ["plusieurs", "contre", "après", "petit"],
         correctAnswer: 0,
-        explanation: "On 'réduit' un nombre, une quantité ou des effectifs. 'Rapetisser' se dit de la taille, 'raccourcir' d'une longueur ou d'une durée, et 'abréger' d'un texte ou d'un discours.",
-        bdlLink: "https://vitrinelinguistique.oqlf.gouv.qc.ca/le-vocabulaire/nuances-semantiques"
+        explanation: "Le préfixe « poly- » (du grec polus) signifie « plusieurs, nombreux » : un polygone a plusieurs côtés."
+    },
+    {
+        id: "voc18",
+        category: "Vocabulaire",
+        type: "definition",
+        topic: "Adjectif prolixe",
+        question: "Que signifie l'adjectif « prolixe » ?",
+        options: ["avare de mots", "qui s'exprime trop longuement", "rapide", "poli"],
+        correctAnswer: 1,
+        explanation: "Une personne « prolixe » parle ou écrit de façon abondante, avec trop de mots."
+    },
+    {
+        id: "voc19",
+        category: "Vocabulaire",
+        type: "definition",
+        topic: "Expression « avoir le cœur sur la main »",
+        question: "Que signifie l'expression « avoir le cœur sur la main » ?",
+        options: ["être généreux", "être anxieux", "être amoureux", "être malade"],
+        correctAnswer: 0,
+        explanation: "« Avoir le cœur sur la main » signifie être très généreux, prêt à aider les autres."
+    },
+    {
+        id: "voc20",
+        category: "Vocabulaire",
+        type: "definition",
+        topic: "Suffixe -cide",
+        question: "Que signifie le suffixe « -cide » comme dans « homicide » ?",
+        options: ["qui tue", "qui soigne", "qui étudie", "qui fuit"],
+        correctAnswer: 0,
+        explanation: "Le suffixe « -cide » (du latin caedere, tuer) signifie « qui tue » : un homicide est le fait de tuer un être humain."
+    },
+    {
+        id: "voc21",
+        category: "Vocabulaire",
+        type: "definition",
+        topic: "Verbe stigmatiser",
+        question: "Que signifie le verbe « stigmatiser » ?",
+        options: ["féliciter", "blâmer publiquement", "ignorer", "encourager"],
+        correctAnswer: 1,
+        explanation: "« Stigmatiser » signifie critiquer, dénoncer ou condamner publiquement quelqu'un ou quelque chose."
     }
 ];
