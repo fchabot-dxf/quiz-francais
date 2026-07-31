@@ -420,3 +420,125 @@ a) *auxquels* est un pronom relatif complément direct du verbe.
 b) *auxquels* est un pronom relatif complément de phrase.
 c) *auxquels* est un pronom démonstratif dont l'antécédent est *ouvrage*.
 d) *auxquels* est un pronom relatif complément indirect du verbe.
+
+---
+
+## Corrigé
+
+> Réponses établies à partir des règles de grammaire, d'orthographe et de vocabulaire.
+> Aucun corrigé officiel n'accompagnait les images ; ce corrigé est donc **reconstitué**.
+> Les questions 1 et 14 sont commentées plus bas, car un second choix y est défendable.
+
+### Partie A — 1. Orthographe grammaticale et morphologie
+*(On cherche la phrase qui contient une **erreur**.)*
+
+| # | Rép. | Justification |
+|---|------|---------------|
+| 1 | **b** | *frais* (nom sans singulier) commande *aucuns frais* — voir la note. |
+| 2 | **d** | *Construit* se rapporte à *l'autoroute* (fém.) → *Construite*. |
+| 3 | **c** | *Il faut que* + subjonctif → *que tu **croies*** (et non *crois*). |
+| 4 | **c** | *essoufflée* commence par une voyelle → *tout* reste invariable (*tout essoufflée*). |
+| 5 | **b** | *se rencontrer* : *se* (COD) placé avant → *se sont **rencontrées***. |
+| 6 | **a** | *rose* est un adjectif variable → *des pantalons **roses***. |
+| 7 | **d** | *Si* + imparfait → conditionnel dans la principale : *je **courrais***. |
+| 8 | **b** | *séjourner* est intransitif ; *où* n'est pas COD → *séjourné* (invariable). |
+| 9 | **b** | *demi* placé après le nom s'accorde en genre → *cinq heures et **demie***. |
+| 10 | **a** | Impératif d'un verbe en *-er* : pas de *s* devant *nous* → *Informe-nous*. |
+| 11 | **c** | Pluriel de *bail* = *baux* (et non *bails*). |
+| 12 | **b** | *coûter* (prix) : complément de mesure, pas de COD → *couté* (invariable). |
+| 13 | **a** | *tout* devant *une semaine* (fém.) → *toute une semaine*. |
+| 14 | **b** | *l'* (= l'idée, fém.) est COD placé avant → *je l'avais **imaginée*** — voir la note. |
+| 15 | **a** | *même* = adverbe (« aussi ») → invariable (*elles ont **même** insisté*). |
+| 16 | **b** | Contexte « bottes de foin » → verbe *lier* : *qu'ils **lieront*** (et non *liront*). |
+| 17 | **c** | Pluriel de *sarrau* = *sarraus* (et non *sarraux*). |
+| 18 | **a** | *faire* + infinitif : le participe *fait* reste invariable → *fait chercher*. |
+| 19 | **d** | *anecdote* est féminin → *telle anecdote* (et non *tel*). |
+| 20 | **d** | *Quelque* devant un numéral = adverbe (« environ ») → invariable : *quelque vingt-cinq*. |
+| 21 | **a** | Locution *quoi qu'il en dise* (« peu importe ce qu'il dit ») : en deux mots (*quoi que*). |
+
+### Partie A — 2. Syntaxe
+*(On cherche l'**erreur de syntaxe**.)*
+
+| # | Rép. | Justification |
+|---|------|---------------|
+| 22 | **b** | *ce n'est pas moi qui* → indicatif 1ʳᵉ pers. : *qui **ai** eu* (et non *aie*). |
+| 23 | **c** | *craindre que* + subjonctif → *qu'il **soit** trop tôt*. |
+| 24 | **b** | *prévoir d'avance* est un pléonasme (*prévoir* = « voir à l'avance »). |
+| 25 | **a** | Double marque de *de* : *de cette voisine **dont*** → *que je t'ai parlé*. |
+| 26 | **a** | *après que* + indicatif → *après que ses parents **sont** arrivés*. |
+| 27 | **a** | *se rappeler* est transitif direct → *que je me rappelle* (et non *dont*). |
+
+### Partie A — 2. Ponctuation
+*(On cherche l'**erreur de ponctuation**.)*
+
+| # | Rép. | Justification |
+|---|------|---------------|
+| 28 | **b** | Charnière en tête de phrase → virgule : *De plus**,** Léonie…* |
+| 29 | **d** | Pas de deux-points entre le verbe et son COD : *Nous avons visité Paris…* |
+
+### Partie A — 2. Marqueurs de relation
+*(On cherche le marqueur **mal employé**.)*
+
+| # | Rép. | Justification |
+|---|------|---------------|
+| 30 | **c** | *c'est pourquoi* (conséquence) illogique : partir vite ≠ avoir « pleinement le temps ». |
+| 31 | **c** | *parce que* inverse la cause : la grève **entraîne** le retard (→ *de sorte que*). |
+
+### Partie A — 3. Orthographe lexicale
+*(On cherche l'**erreur d'orthographe**.)*
+
+| # | Rép. | Justification |
+|---|------|---------------|
+| 32 | **c** | Le nom s'écrit *soutien* (sans *t*). |
+| 33 | **b** | Le nom s'écrit *diagnostic* (*diagnostique* = adjectif/verbe). |
+| 34 | **d** | *désillusion* prend deux *l*. |
+| 35 | **a** | *exubérant* s'écrit sans *h*. |
+
+### Partie A — 4. Vocabulaire
+*(On cherche l'**erreur de vocabulaire**.)*
+
+| # | Rép. | Justification |
+|---|------|---------------|
+| 36 | **b** | Blanchir de l'argent → *blanchiment* (et non *blanchissement*). |
+| 37 | **b** | Le terme correct est *aéroport* (et non *aréoport*). |
+| 38 | **c** | Le métal est l'*aluminium* (et non *aluminum*, forme anglaise). |
+| 39 | **b** | Le verso d'un document → *au dos* / *au verso* ; *endos* = endossement bancaire. |
+
+### Partie B — 1. Vocabulaire (bonne définition)
+
+| # | Rép. | # | Rép. | # | Rép. |
+|---|------|---|------|---|------|
+| 40 | **a** étude de | 45 | **b** approuver | 50 | **c** admirer |
+| 41 | **a** contre | 46 | **b** qui parle beaucoup | 51 | **a** littéralement |
+| 42 | **c** qui mange | 47 | **a** obéir | 52 | **a** être méticuleux |
+| 43 | **b** encourager vivement | 48 | **a** pardonner | | |
+| 44 | **a** équilibré | 49 | **a** être très impatient | | |
+
+### Partie B — 2. Orthographe grammaticale (bonne justification)
+
+| # | Rép. | Justification |
+|---|------|---------------|
+| 53 | **b** | *exigeant* = adjectif verbal (qualité) qui s'accorde avec *enseignant*. |
+| 54 | **c** | *lui* reprend le GPrép *à cette athlète* (bénéficiaire de l'action). |
+| 55 | **b** | *que* est attribut du sujet *ma cousine* (verbe attributif *devenir*). |
+| 56 | **a** | Participe invariable : le vrai COD (*des gens accueillants*, repris par *en*) est placé après. |
+| 57 | **d** | *quelles que* : *quel* s'accorde avec le sujet qui suit, *les difficultés*. |
+
+### Partie B — 3. Syntaxe et ponctuation (bonne justification)
+
+| # | Rép. | Justification |
+|---|------|---------------|
+| 58 | **a** | Le deux-points introduit une **cause** (pourquoi je suis en retard). |
+| 59 | **a** | Les virgules encadrent une **relative explicative** (non essentielle). |
+| 60 | **d** | *faire allusion **à*** → *auxquels* = complément **indirect** du verbe. |
+
+### Notes sur les cas discutables
+
+- **Q1** — La bonne réponse repose sur la règle « *aucun* se met au pluriel devant un nom
+  qui n'a pas de singulier » : *les frais* → *aucuns frais*. Les autres soulignés
+  (*bleu lavande*, *orange*, *succulents*) sont corrects. Certains ouvrages tolèrent
+  toutefois *aucun frais* ; au TECFÉE, on attend *aucuns frais*.
+- **Q14** — La faute claire est **b** (*imaginée*). La phrase **d** (*Ils se sont rappelés
+  de bons souvenirs*) est aussi contestable : *se rappeler* étant transitif direct,
+  le participe devrait rester invariable (*rappelé*, COD placé après). Comme chaque
+  question ne vise qu'une faute, l'intention de l'examen est **b**.
